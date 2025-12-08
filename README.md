@@ -1,17 +1,13 @@
 🕹️ Tic-Tac-Toe Console Game
+
 Project Overview
 Tic-Tac-Toe is a simple and classic game implemented as a console application using Python.
-
 This project is ideal for beginners looking to understand programming fundamentals, including:
 
-Functions
-
-Conditional statements (if/else)
-
-Loops (while, for)
-
-Basic data structures (lists/arrays)
-
+* Functions
+* Conditional statements (if/else)
+* Loops (while, for)
+* Basic data structures (lists/arrays)
 You can play against a friend (two-player mode) or challenge an AI opponent!
 
 🚀 Getting Started
@@ -25,18 +21,14 @@ The project requires no external dependencies other than the standard Python lib
 
 🎮 Usage
 To run the game, navigate to the project directory and execute the main Python script using your Python interpreter.
-
 The game will prompt you to:
 
-Choose between a two-player game or playing against the AI.
-
-Enter your moves by specifying the position (e.g., coordinates or a number from 1 to 9).
+* Choose between a two-player game or playing against the AI.
+* Enter your moves by specifying the position (e.g., coordinates or a number from 1 to 9).
 
 ✨ Key Features
-Two-Player Mode: Play against a human opponent.
+* Two-Player Mode: Play against a human opponent.
+* AI Opponent: Challenge a basic computer player.
+* Console Interface: Simple, text-based interaction.
+* Clear Structure: Code is organized with functions for game logic (checking for wins, handling turns, updating the board).
 
-AI Opponent: Challenge a basic computer player.
-
-Console Interface: Simple, text-based interaction.
-
-Clear Structure: Code is organized with functions for game logic (checking for wins, handling turns, updating the board).
